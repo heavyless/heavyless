@@ -7,7 +7,7 @@
 
 <!-- STATUS BADGES -->
 <a href="https://github.com/heavyless?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOSITORIES-11_ACTIVE-070709?style=for-the-badge&logo=github&logoColor=FF003C&labelColor=12060A" alt="Repositories" />
+  <img src="https://img.shields.io/badge/REPOSITORIES-20%2B_ACTIVE-070709?style=for-the-badge&logo=github&logoColor=FF003C&labelColor=12060A" alt="Repositories" />
 </a>
 <a href="https://github.com/heavyless">
   <img src="https://img.shields.io/badge/ARCHITECTURE-ZERO_BLOAT-070709?style=for-the-badge&logo=terminal&logoColor=FF003C&labelColor=12060A" alt="Zero Bloat" />
@@ -81,6 +81,22 @@
     </td>
   </tr>
 </table>
+
+<br/>
+
+## `//` AGENT PLUGINS &amp; TOOLING ECOSYSTEM
+
+| Module | Purpose | Stack |
+| :--- | :--- | :--- |
+| [`agy-plugin-linter`](https://github.com/heavyless/agy-plugin-linter) | Zero-dependency CLI validator for plugins, skills &amp; hooks | `Node.js` |
+| [`agy-guard-plugin`](https://github.com/heavyless/agy-guard-plugin) | `PreToolUse` command safety guard &amp; security audit skill | `Hooks · Node.js` |
+| [`agy-gitflow-plugin`](https://github.com/heavyless/agy-gitflow-plugin) | Conventional Commits, PR craft &amp; changelog automation | `Git · Skills` |
+| [`agy-perf-profiler-plugin`](https://github.com/heavyless/agy-perf-profiler-plugin) | Evidence-first CPU/memory profiling &amp; bundle diet | `Perf · Skills` |
+| [`agy-docker-ops-plugin`](https://github.com/heavyless/agy-docker-ops-plugin) | Multi-stage Dockerfile hardening &amp; Compose debugger | `Docker · DevOps` |
+| [`agy-sql-architect-plugin`](https://github.com/heavyless/agy-sql-architect-plugin) | Schema design, `EXPLAIN ANALYZE` tuning &amp; zero-downtime migrations | `SQL · Postgres` |
+| [`agy-api-craft-plugin`](https://github.com/heavyless/agy-api-craft-plugin) | OpenAPI 3.1 authoring &amp; breaking-change contract review | `REST · OpenAPI` |
+| [`agy-docs-forge-plugin`](https://github.com/heavyless/agy-docs-forge-plugin) | Developer-first READMEs, ADRs &amp; Mermaid architecture | `Docs · ADR` |
+| [`agy-cyberpunk-red-theme`](https://github.com/heavyless/agy-cyberpunk-red-theme) | Obsidian black &amp; neon crimson (`#FF003C`) design tokens | `CSS · JSON` |
 
 <br/>
 
