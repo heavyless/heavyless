@@ -40,13 +40,13 @@
 
     <text x="52" y="150" fill="#FF2A55">"focus"</text>
     <text x="142" y="150" fill="#71717A">:</text>
-    <text x="160" y="150" fill="#E4E4E7">["Compilers &amp; Transpilers", "Zero-Dependency CLIs", "Web Audio &amp; DevTools"]</text>
-    <text x="860" y="150" fill="#71717A">,</text>
+    <text x="160" y="150" fill="#E4E4E7">["Control Engineering (WRO/FLL/VEX/FTC/FRC)", "Compilers", "Zero-Dep CLIs"]</text>
+    <text x="895" y="150" fill="#71717A">,</text>
 
     <text x="52" y="174" fill="#FF2A55">"core"</text>
     <text x="142" y="174" fill="#71717A">:</text>
-    <text x="160" y="174" fill="#E4E4E7">["C++", "x86-64 NASM", "Python", "JavaScript", "HTML5 Canvas"]</text>
-    <text x="740" y="174" fill="#71717A">,</text>
+    <text x="160" y="174" fill="#E4E4E7">["C++", "x86-64 NASM", "Java", "Python", "JavaScript"]</text>
+    <text x="665" y="174" fill="#71717A">,</text>
 
     <text x="52" y="198" fill="#FF2A55">"ethos"</text>
     <text x="142" y="198" fill="#71717A">:</text>
